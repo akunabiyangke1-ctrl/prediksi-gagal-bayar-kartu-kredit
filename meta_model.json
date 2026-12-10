@@ -1,0 +1,38 @@
+{
+  "model": "Decision Tree",
+  "ambang": 0.46,
+  "biaya_fn": 5,
+  "biaya_fp": 1,
+  "kolom_fitur": [
+    "LIMIT_BAL",
+    "EDUCATION",
+    "AGE",
+    "PAY_SEP",
+    "PAY_AUG",
+    "PAY_JUL",
+    "PAY_JUN",
+    "PAY_MAY",
+    "PAY_APR",
+    "BILL_AMT_SEP",
+    "BILL_AMT_AUG",
+    "BILL_AMT_JUL",
+    "BILL_AMT_JUN",
+    "BILL_AMT_MAY",
+    "BILL_AMT_APR",
+    "PAY_AMT_SEP",
+    "PAY_AMT_AUG",
+    "PAY_AMT_JUL",
+    "PAY_AMT_JUN",
+    "PAY_AMT_MAY",
+    "PAY_AMT_APR"
+  ],
+  "hyperparameter": {
+    "min_samples_leaf": 200,
+    "max_depth": 8,
+    "criterion": "entropy"
+  },
+  "pr_auc_test": 0.5303,
+  "recall_test": 0.7106,
+  "precision_test": 0.3789,
+  "sumber_data": "UCI Default of Credit Card Clients (Yeh, 2009), CC BY 4.0"
+}
